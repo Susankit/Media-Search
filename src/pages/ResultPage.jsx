@@ -23,7 +23,6 @@ const ResultPage = () => {
     setCurrentPage(1);
   }, [query]);
 
-  //   const { query } = useSelector((store) => store.search);
 
   return (
     <div>

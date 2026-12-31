@@ -6,7 +6,6 @@ const PreviewPage = () => {
   const item = location.state?.item;
 
   if (!item) return <div>Media not found</div>;
-  // console.log(item.src);
 
   return (
     <div className="flex gap-2 p-10 h-160">

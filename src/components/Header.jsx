@@ -8,18 +8,18 @@ const Header = () => {
         Media Search <i className="ri-search-2-line"></i>
       </div>
       <div className="flex justify-between gap-10 bg-(--creamy-white) rounded-full w-1/5 text-black text-xl px-5 py-2">
-        <Link to="/" className="hover:scale-110 transition-transform duration-300">
+        <Link
+          to="/"
+          className="hover:scale-110 transition-transform duration-300"
+        >
           <i className="ri-home-3-fill"></i> Home
         </Link>
-        <Link to="/collection" className="hover:scale-110 transition-transform duration-300">
-        <i className="ri-bookmark-fill"></i>  Collection
+        <Link
+          to="/collection"
+          className="hover:scale-110 transition-transform duration-300"
+        >
+          <i className="ri-bookmark-fill"></i> Collection
         </Link>
-        {/* <Link to="" className="hover:scale-110 transition-transform duration-300">
-        <i class="ri-heart-fill"></i>  Favs
-        </Link> */}
-        {/* <Link to="" className="hover:scale-110 transition-transform duration-300">
-        <i className="ri-fire-fill"></i>  Trending
-        </Link> */}
       </div>
     </div>
   );

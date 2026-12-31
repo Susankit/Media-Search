@@ -18,33 +18,10 @@ const ComponentCard = ({ item }) => {
 
   return (
     <div className="w-[20vw] h-80 relative rounded-xl overflow-hidden">
-      {/* <a className="h-full" target="_blank" href={item.url}>
-        {item.type == "photo" ? (
-          <img
-            className="h-full w-full object-cover object-center"
-            src={item.thumbnail}
-          />
-        ) : (
-          ""
-        )}
-        {item.type == "video" ? (
-          <video
-            className="h-full w-full object-cover object-center"
-            autoPlay
-            loop
-            muted
-            src={item.src}
-          ></video>
-        ) : (
-          ""
-        )}
-      </a> */}
       <Link to="/preview" state={{ item: item }}>
-        {/* <PreviewPage /> */}
         {item.type == "photo" ? (
           <img
             className="h-full w-full object-cover object-center"
-            // src={item.src}
             src={item.thumbnail}
           />
         ) : (
@@ -53,12 +30,6 @@ const ComponentCard = ({ item }) => {
         {item.type == "video" ? (
           <video
             ref={videoRef}
-            // onMouseEnter={() => {
-            //   handleMouseEnter();
-            // }}
-            // onMouseLeave={() => {
-            //   handleMouseLeave();
-            // }}
             className="h-full w-full object-cover object-center hover:scale-110 transition-transform "
             loop
             muted
