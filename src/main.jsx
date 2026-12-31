@@ -8,7 +8,7 @@ import { BrowserRouter } from "react-router-dom";
 
 createRoot(document.getElementById("root")).render(
   <Provider store={store}>
-    <BrowserRouter basename="/Media-Search">
+    <BrowserRouter basename="/Media-Search/">
       <App />
     </BrowserRouter>
   </Provider>,
